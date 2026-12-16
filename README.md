@@ -9,7 +9,7 @@
 - [Claude Code](https://code.claude.com/docs/en/setup), angemeldet mit Abo, Teams-Account oder API-Key
 - Git
 - [uv](https://docs.astral.sh/uv/getting-started/installation/) — führt die Python-Werkzeuge aus und installiert Python bei Bedarf selbst
-- Node.js 20 oder neuer und OpenSpec, nur für Übung 2: `npm install -g @fission-ai/openspec@latest`
+- Node.js 22.20 oder neuer und OpenSpec, nur für Übung 2: `npm install -g @fission-ai/openspec@latest`
 - Optional [Obsidian](https://obsidian.md) als Viewer: den Repo-Ordner als Vault öffnen. Jeder andere Markdown-Viewer tut es auch.
 
 Unter Windows läuft alles nativ; Claude Code braucht dort Git for Windows. Einzige Ausnahme ist die Sandbox, die es nur unter macOS, Linux und WSL2 gibt.
